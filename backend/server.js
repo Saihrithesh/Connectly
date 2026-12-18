@@ -1,5 +1,18 @@
 const express = require("express");
 const app = express();
+const path = require("path");
+
+// Serve frontend files
+app.use(express.static(
+    path.join(__dirname, "../frontend")
+));
+
+// Default homepage
+app.get("/", (req, res) => {
+    res.sendFile(
+        path.join(__dirname, "../frontend/index.html")
+    );
+});
 
 // Your middleware
 app.use(express.json());
