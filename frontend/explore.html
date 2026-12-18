@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Explore — Connectly</title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="left-sidebar" id="left-sidebar"></aside>
+
+      <main class="main-column">
+        <div class="page-header">
+          <div>
+            <h1 class="page-title">Explore &amp; Search</h1>
+            <p class="page-subtitle">Find creators by name or username, and browse posts by #hashtag</p>
+          </div>
+        </div>
+
+        <div class="search-box">
+          <span id="search-icon"></span>
+          <input
+            type="search"
+            id="explore-search-input"
+            class="search-input"
+            placeholder="Search people (@username or name) or #hashtags..."
+          />
+        </div>
+
+        <div class="tabs" role="tablist">
+          <button type="button" class="tab-btn active" data-tab="all">All</button>
+          <button type="button" class="tab-btn" data-tab="people">People</button>
+          <button type="button" class="tab-btn" data-tab="posts">Posts &amp; Hashtags</button>
+        </div>
+
+        <div id="active-hashtag-banner" class="card hidden" style="padding: 12px 16px; display: flex; align-items: center; justify-content: space-between;">
+          <div>
+            Showing posts tagged <strong id="active-hashtag-label" style="color: var(--accent);"></strong>
+          </div>
+          <button type="button" class="btn btn-secondary btn-sm" id="clear-hashtag-btn">Clear filter</button>
+        </div>
+
+        <section id="explore-people-section" style="display: flex; flex-direction: column; gap: 12px;"></section>
+        <section id="explore-posts-section" style="display: flex; flex-direction: column; gap: 16px;"></section>
+
+        <div id="explore-load-more-wrap" class="hidden" style="text-align: center; padding: 6px 0 18px;">
+          <button type="button" class="btn btn-secondary" id="explore-load-more">Load More Posts</button>
+        </div>
+      </main>
+
+      <aside class="right-sidebar" id="right-sidebar"></aside>
+    </div>
+
+    <script type="module" src="/js/pages/explore.js"></script>
+  </body>
+</html>

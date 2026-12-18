@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="60%" stop-color="#312e81"/>
+      <stop offset="100%" stop-color="#4338ca"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#sky)"/>
+  <circle cx="930" cy="140" r="65" fill="#fde68a" opacity="0.9"/>
+  <path d="M0 470 L280 280 L540 430 L820 230 L1200 450 L1200 630 L0 630 Z" fill="#1e1b4b"/>
+  <path d="M0 520 L350 370 L680 490 L980 340 L1200 490 L1200 630 L0 630 Z" fill="#312e81" opacity="0.85"/>
+  <text x="90" y="130" font-family="system-ui, -apple-system, sans-serif" font-size="44" font-weight="700" fill="#ffffff">Evening Ridge Hike</text>
+  <text x="90" y="178" font-family="system-ui, -apple-system, sans-serif" font-size="22" fill="#c7d2fe">Golden hour above the clouds — unplugged &amp; recharged.</text>
+</svg>

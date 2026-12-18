@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create Account — Connectly</title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body class="auth-page">
+    <header class="top-nav">
+      <a href="/index.html" class="brand-logo">
+        <span class="brand-mark" id="brand-icon"></span>
+        <span>Connectly</span>
+      </a>
+      <a href="/login.html" class="btn btn-secondary">Log In</a>
+    </header>
+
+    <main class="auth-container">
+      <section class="card auth-card">
+        <h1 class="auth-title">Join Connectly</h1>
+        <p class="auth-subtitle">Create your profile and start sharing with the community.</p>
+
+        <div id="register-alert" class="alert-box alert-error hidden" role="alert"></div>
+
+        <form id="register-form" novalidate>
+          <div class="form-group">
+            <label class="form-label" for="name">Full Name</label>
+            <input class="form-input" id="name" name="name" type="text" placeholder="Maya Lin" required />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="username">Username</label>
+            <input
+              class="form-input"
+              id="username"
+              name="username"
+              type="text"
+              placeholder="mayalin"
+              required
+            />
+            <span class="form-hint">3–24 characters: letters, numbers, or underscores.</span>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="email">Email Address</label>
+            <input
+              class="form-input"
+              id="email"
+              name="email"
+              type="email"
+              placeholder="maya@example.com"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="password">Password</label>
+            <div class="password-wrap">
+              <input
+                class="form-input"
+                id="password"
+                name="password"
+                type="password"
+                placeholder="At least 8 characters"
+                required
+              />
+              <button type="button" class="password-toggle" id="toggle-password" aria-label="Toggle password"></button>
+            </div>
+            <div class="strength-bar"><div class="strength-fill" id="strength-fill"></div></div>
+            <span class="form-hint" id="strength-text">Include uppercase, lowercase, and a number (min 8 chars).</span>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="confirmPassword">Confirm Password</label>
+            <input
+              class="form-input"
+              id="confirmPassword"
+              name="confirmPassword"
+              type="password"
+              placeholder="Repeat password"
+              required
+            />
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block" id="register-submit">Create Account</button>
+        </form>
+
+        <p style="margin: 20px 0 0; text-align: center; font-size: 0.9rem; color: var(--text-secondary);">
+          Already have an account? <a href="/login.html" style="color: var(--accent); font-weight: 700;">Log in</a>
+        </p>
+      </section>
+    </main>
+
+    <script type="module" src="/js/pages/register.js"></script>
+  </body>
+</html>

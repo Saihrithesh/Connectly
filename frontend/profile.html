@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile — Connectly</title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="left-sidebar" id="left-sidebar"></aside>
+
+      <main class="main-column">
+        <section id="profile-header-container"></section>
+
+        <div class="page-header" style="padding: 12px 18px;">
+          <h2 style="margin: 0; font-size: 1.05rem; font-weight: 700;">Posts</h2>
+        </div>
+
+        <section id="profile-posts-container" style="display: flex; flex-direction: column; gap: 16px;"></section>
+
+        <div id="profile-load-more-wrap" class="hidden" style="text-align: center; padding: 6px 0 18px;">
+          <button type="button" class="btn btn-secondary" id="profile-load-more">Load More Posts</button>
+        </div>
+      </main>
+
+      <aside class="right-sidebar" id="right-sidebar"></aside>
+    </div>
+
+    <script type="module" src="/js/pages/profile.js"></script>
+  </body>
+</html>

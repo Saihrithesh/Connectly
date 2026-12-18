@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Notifications — Connectly</title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="left-sidebar" id="left-sidebar"></aside>
+
+      <main class="main-column">
+        <div class="page-header">
+          <div>
+            <h1 class="page-title">Notifications</h1>
+            <p class="page-subtitle" id="notifications-subtitle">Stay updated on likes, comments, and new followers</p>
+          </div>
+          <button type="button" class="btn btn-secondary btn-sm" id="mark-all-read-btn">Mark all read</button>
+        </div>
+
+        <div class="tabs" role="tablist">
+          <button type="button" class="tab-btn active" data-filter="all">All</button>
+          <button type="button" class="tab-btn" data-filter="unread">Unread</button>
+        </div>
+
+        <section id="notifications-list" style="display: flex; flex-direction: column; gap: 10px;"></section>
+
+        <div id="notifications-load-more-wrap" class="hidden" style="text-align: center; padding: 6px 0 18px;">
+          <button type="button" class="btn btn-secondary" id="notifications-load-more">Load More</button>
+        </div>
+      </main>
+
+      <aside class="right-sidebar" id="right-sidebar"></aside>
+    </div>
+
+    <script type="module" src="/js/pages/notifications.js"></script>
+  </body>
+</html>

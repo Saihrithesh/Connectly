@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home Feed — Connectly</title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="left-sidebar" id="left-sidebar"></aside>
+
+      <main class="main-column">
+        <div class="page-header">
+          <div>
+            <h1 class="page-title">Home Feed</h1>
+            <p class="page-subtitle">Latest updates from people you follow and your own posts</p>
+          </div>
+          <a href="/explore.html" class="btn btn-secondary btn-sm">Discover People</a>
+        </div>
+
+        <section class="card composer-card" id="inline-composer">
+          <form id="feed-post-form">
+            <div class="composer-row">
+              <div id="composer-avatar"></div>
+              <div class="composer-body">
+                <textarea
+                  class="composer-textarea"
+                  id="composer-content"
+                  name="content"
+                  maxlength="1000"
+                  placeholder="Share what you're building, thinking, or discovering... Use #hashtags"
+                ></textarea>
+
+                <div class="composer-preview hidden" id="composer-preview">
+                  <img id="composer-preview-img" alt="Upload preview" />
+                  <button
+                    type="button"
+                    class="composer-preview-remove"
+                    id="composer-remove-img"
+                    aria-label="Remove image"
+                  ></button>
+                </div>
+
+                <div class="composer-actions">
+                  <div class="composer-tools">
+                    <label class="btn btn-secondary btn-sm" style="cursor: pointer;" id="composer-image-label">
+                      <span id="composer-image-icon"></span>
+                      <span>Photo</span>
+                      <input
+                        type="file"
+                        id="composer-image-input"
+                        accept="image/jpeg,image/png,image/webp,image/gif"
+                        class="hidden"
+                      />
+                    </label>
+                    <span class="char-counter" id="composer-char-count">0 / 1000</span>
+                  </div>
+                  <button type="submit" class="btn btn-primary btn-sm" id="composer-submit">Post</button>
+                </div>
+              </div>
+            </div>
+          </form>
+        </section>
+
+        <section id="feed-posts-container" style="display: flex; flex-direction: column; gap: 16px;"></section>
+
+        <div id="feed-load-more-wrap" class="hidden" style="text-align: center; padding: 6px 0 18px;">
+          <button type="button" class="btn btn-secondary" id="feed-load-more">Load More Posts</button>
+        </div>
+      </main>
+
+      <aside class="right-sidebar" id="right-sidebar"></aside>
+    </div>
+
+    <script type="module" src="/js/pages/feed.js"></script>
+  </body>
+</html>

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Settings — Connectly</title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="left-sidebar" id="left-sidebar"></aside>
+
+      <main class="main-column">
+        <div class="page-header">
+          <div>
+            <h1 class="page-title">Account Settings</h1>
+            <p class="page-subtitle">Manage your profile details, security, and account</p>
+          </div>
+        </div>
+
+        <!-- Edit Profile -->
+        <section class="card settings-section">
+          <h2 class="settings-section-title">Profile Information</h2>
+          <p class="settings-section-desc">Update how your profile appears across Connectly.</p>
+
+          <form id="settings-profile-form">
+            <div class="form-group">
+              <label class="form-label" for="set-name">Full Name</label>
+              <input class="form-input" id="set-name" name="name" type="text" required />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="set-username">Username</label>
+              <input class="form-input" id="set-username" name="username" type="text" required />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="set-bio">Bio</label>
+              <textarea class="form-textarea" id="set-bio" name="bio" maxlength="200"></textarea>
+            </div>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
+              <div class="form-group">
+                <label class="form-label" for="set-location">Location</label>
+                <input class="form-input" id="set-location" name="location" type="text" maxlength="80" />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="set-website">Website</label>
+                <input
+                  class="form-input"
+                  id="set-website"
+                  name="website"
+                  type="url"
+                  placeholder="https://example.com"
+                />
+              </div>
+            </div>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
+              <div class="form-group">
+                <label class="form-label" for="set-avatar">Profile Picture</label>
+                <input class="form-input" id="set-avatar" name="profilePicture" type="file" accept="image/*" />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="set-cover">Cover Image</label>
+                <input class="form-input" id="set-cover" name="coverImage" type="file" accept="image/*" />
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary" id="save-profile-btn">Save Profile Changes</button>
+          </form>
+        </section>
+
+        <!-- Change Password -->
+        <section class="card settings-section">
+          <h2 class="settings-section-title">Change Password</h2>
+          <p class="settings-section-desc">Choose a strong password with uppercase, lowercase, and numbers.</p>
+
+          <form id="settings-password-form">
+            <div class="form-group">
+              <label class="form-label" for="currentPassword">Current Password</label>
+              <input class="form-input" id="currentPassword" name="currentPassword" type="password" required />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="newPassword">New Password</label>
+              <input class="form-input" id="newPassword" name="newPassword" type="password" required />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="confirmNewPassword">Confirm New Password</label>
+              <input class="form-input" id="confirmNewPassword" name="confirmPassword" type="password" required />
+            </div>
+
+            <button type="submit" class="btn btn-secondary" id="save-password-btn">Update Password</button>
+          </form>
+        </section>
+
+        <!-- Session & Danger Zone -->
+        <section class="card settings-section">
+          <h2 class="settings-section-title">Session</h2>
+          <p class="settings-section-desc">Sign out of your active Connectly session on this browser.</p>
+          <button type="button" class="btn btn-secondary" id="settings-logout-btn">Log Out</button>
+        </section>
+
+        <section class="card settings-section danger-zone">
+          <h2 class="settings-section-title" style="color: var(--danger);">Danger Zone</h2>
+          <p class="settings-section-desc">
+            Permanently delete your account, posts, comments, likes, follows, and notifications.
+          </p>
+
+          <form id="delete-account-form">
+            <div class="form-group">
+              <label class="form-label" for="delete-password">Confirm Password to Delete Account</label>
+              <input
+                class="form-input"
+                id="delete-password"
+                name="password"
+                type="password"
+                placeholder="Enter your password"
+                required
+              />
+            </div>
+            <button type="submit" class="btn btn-danger" id="delete-account-btn">Delete Account Permanently</button>
+          </form>
+        </section>
+      </main>
+
+      <aside class="right-sidebar" id="right-sidebar"></aside>
+    </div>
+
+    <script type="module" src="/js/pages/settings.js"></script>
+  </body>
+</html>

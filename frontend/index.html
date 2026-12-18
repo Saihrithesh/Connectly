@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Connectly — Share moments, ideas, and conversations</title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body class="auth-page">
+    <header class="top-nav">
+      <a href="/index.html" class="brand-logo">
+        <span class="brand-mark" id="brand-icon"></span>
+        <span>Connectly</span>
+      </a>
+      <div style="display: flex; gap: 10px; align-items: center;">
+        <a href="/explore.html" class="btn btn-ghost">Explore</a>
+        <a href="/login.html" class="btn btn-secondary">Log In</a>
+        <a href="/register.html" class="btn btn-primary">Get Started</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="landing-hero">
+        <div>
+          <div class="hero-badge" id="hero-badge">Modern Social Networking</div>
+          <h1 class="hero-title">
+            Connect with people who share your <span class="hero-gradient-text">curiosity</span>.
+          </h1>
+          <p class="hero-desc">
+            Connectly brings together thoughtful posts, rich photography, real-time notifications, and
+            personalized feeds in a fast, distraction-free space.
+          </p>
+          <div class="hero-cta">
+            <a href="/register.html" class="btn btn-primary">Create Free Account</a>
+            <a href="/login.html" class="btn btn-secondary">Sign In to Feed</a>
+          </div>
+        </div>
+
+        <div class="card hero-preview">
+          <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 14px;">
+            <span class="avatar">ML</span>
+            <div>
+              <div style="font-weight: 700;">Maya Lin</div>
+              <div style="font-size: 0.82rem; color: var(--text-muted);">@mayalin · Just now</div>
+            </div>
+          </div>
+          <p style="margin: 0 0 14px; font-size: 0.96rem; color: var(--text-primary);">
+            Shipping our clean new social workspace today! Share updates, follow creators, and explore
+            <span class="hashtag-link">#designsystems</span> and <span class="hashtag-link">#webdev</span>.
+          </p>
+          <img
+            src="/assets/demo/post-design.svg"
+            alt="Connectly preview"
+            style="border-radius: 12px; border: 1px solid var(--border-color); margin-bottom: 14px;"
+          />
+          <div style="display: flex; gap: 10px;">
+            <span class="post-action-btn liked">♥ 24 Likes</span>
+            <span class="post-action-btn">💬 8 Comments</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="features-section">
+        <div class="card feature-card">
+          <div class="feature-icon" data-feature-icon="feed"></div>
+          <h3 style="margin: 0 0 8px;">Personalized Home Feed</h3>
+          <p style="margin: 0; color: var(--text-secondary); font-size: 0.93rem;">
+            Follow creators and friends to curate a chronological stream of posts, photos, and discussions.
+          </p>
+        </div>
+        <div class="card feature-card">
+          <div class="feature-icon" data-feature-icon="explore"></div>
+          <h3 style="margin: 0 0 8px;">Discover &amp; Hashtags</h3>
+          <p style="margin: 0; color: var(--text-secondary); font-size: 0.93rem;">
+            Search users by name or handle, browse trending hashtags, and surface popular conversations.
+          </p>
+        </div>
+        <div class="card feature-card">
+          <div class="feature-icon" data-feature-icon="security"></div>
+          <h3 style="margin: 0 0 8px;">Secure by Design</h3>
+          <p style="margin: 0; color: var(--text-secondary); font-size: 0.93rem;">
+            Protected by HTTP-only JWT cookies, bcrypt password hashing, and strict input validation.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/js/pages/landing.js"></script>
+  </body>
+</html>
